@@ -1,0 +1,12 @@
+{
+  "ops": 3000000,
+  "fast_book_mops_per_s": 46.65,
+  "reference_book_mops_per_s": 4.07,
+  "speedup": 11.5,
+  "latency_ns": {
+    "limit": {"count": 1650368, "p50": 42, "p99": 265, "p99_9": 399},
+    "market": {"count": 300001, "p50": 57, "p99": 296, "p99_9": 435},
+    "cancel": {"count": 898953, "p50": 64, "p99": 357, "p99_9": 451},
+    "reduce": {"count": 150678, "p50": 66, "p99": 359, "p99_9": 450}
+  }
+}
