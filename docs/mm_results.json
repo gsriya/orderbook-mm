@@ -1,0 +1,11 @@
+{
+  "seeds": 10,
+  "steps_per_seed": 200000,
+  "strategies": {
+    "naive": {"pnl_mean": 3435.1, "pnl_std": 1320.8, "max_abs_inventory_mean": 51.0, "inventory_rms": 44.9, "fills_mean": 6232, "markout_per_fill_ticks": 0.481},
+    "skew 0.1": {"pnl_mean": 5136.6, "pnl_std": 986.2, "max_abs_inventory_mean": 51.0, "inventory_rms": 12.5, "fills_mean": 5789, "markout_per_fill_ticks": 0.688},
+    "skew 0.3": {"pnl_mean": 6879.8, "pnl_std": 931.9, "max_abs_inventory_mean": 37.4, "inventory_rms": 5.4, "fills_mean": 5574, "markout_per_fill_ticks": 0.928},
+    "tox only": {"pnl_mean": 6249.0, "pnl_std": 1315.7, "max_abs_inventory_mean": 51.0, "inventory_rms": 43.3, "fills_mean": 4674, "markout_per_fill_ticks": 0.959},
+    "skew 0.3 + tox": {"pnl_mean": 8402.7, "pnl_std": 1366.7, "max_abs_inventory_mean": 36.5, "inventory_rms": 5.2, "fills_mean": 4533, "markout_per_fill_ticks": 1.312}
+  }
+}
